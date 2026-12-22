@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"
+    <title>GuessGame</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game">
+        <h1>تحدي تخمين الرقم</h1>
+        <p>خمني الرقم من 1 إلى 100</p>
+
+        <input type="number" id="guess"
+        placeholder="اكتبي رقمك هنا"> 
+
+        <button onclick="checkGuess ()">تحقق</button>
+
+        <p id="message">إبدئي اللعب!</p>
+        <p>عدد المحاولات: <span id="attempts">0</span></p>
+
+
+        <button onclick="restartGame()">إعادة اللعب</button>
+    </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
